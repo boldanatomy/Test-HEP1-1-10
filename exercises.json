@@ -9,10 +9,11 @@
   { "id": "hep1-08", "name": "Half Lunge Rocks", "category": "Mobility", "img": "https://cdn.jsdelivr.net/gh/boldanatomy/Test-HEP1-1-10@main/hep1-08-Half%20Lunge%20Rocks.png", "notes": "On hands and knees with chest on an exercise ball, bring one knee forward into a lunge. Gently rock side-to-side and forward-back while keeping pelvic floor relaxed." },
   { "id": "hep1-09", "name": "Marches", "category": "Core", "img": "https://cdn.jsdelivr.net/gh/boldanatomy/Test-HEP1-1-10@main/hep1-09-Marches%20with%20Core.png", "notes": "Lying on your back, exhale and tighten core and pelvic floor. Breathe normally through the set while marching one leg up and down, resetting as needed." },
   { "id": "hep1-10", "name": "Heel Slides", "category": "Core", "img": "https://cdn.jsdelivr.net/gh/boldanatomy/Test-HEP1-1-10@main/hep1-10-Heel%20Slides%20with%20Core.png", "notes": "Lying on your back, exhale and tighten core and pelvic floor. Breathe normally through the set while sliding one heel away and back, resetting as needed." },
-{
+  {
     "id": "handout-01-tibial-nerve-stimulation",
     "name": "Tibial Nerve Stimulation",
     "category": "Handouts",
     "type": "handout",
     "img": "https://cdn.jsdelivr.net/gh/boldanatomy/Test-HEP1-1-10@main/handouts/handout-01-tibial-nerve-stimulation.png"
-  }]
+  }
+]
